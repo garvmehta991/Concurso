@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"a4d18e1b36789812","type":"file","file":"CP/Notes/luv.md","x":-660,"y":-560,"width":400,"height":400},
+		{"id":"6f534d01aa29a953","type":"file","file":"CP/Notes/tricks.md","x":20,"y":-560,"width":400,"height":400},
+		{"id":"5776dc5ae2d1302a","type":"file","file":"CP/Notes/ai.md","x":-500,"y":-20,"width":400,"height":400},
+		{"id":"03683b1358adae02","type":"file","file":"CP/Notes/mistakes.md","x":20,"y":100,"width":400,"height":400}
+	],
+	"edges":[]
+}
