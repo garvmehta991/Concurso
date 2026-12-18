@@ -1,0 +1,280 @@
+{
+    "CP Template": {
+        "scope": "cpp",
+        "prefix": "cp",
+        "body": [
+            "/*",
+            " *  ___   _   _   ____      _      _   _",
+            " * |_ _| | \\ | | / ___|    / \\    | \\ | |",
+            " *  | |  |  \\| | \\___ \\   / _ \\   |  \\| |",
+            " *  | |  | |\\  |  ___) | / ___ \\  | |\\  |",
+            " * |___| |_| \\_| |____/ /_/   \\_\\ |_| \\_|",
+            " */",
+            "#include <bits/stdc++.h>",
+            "using namespace std;",
+            "using ll = long long;",
+            "#define fast ios::sync_with_stdio(false); cin.tie(NULL)",
+            "#define all(x) (x).begin(), (x).end()",
+            "",
+            "void solve()",
+            "{",
+            "    $0",
+            "}",
+            "",
+            "int main()",
+            "{",
+            "    fast;",
+            "    int t = 1;",
+            "    cin >> t;",
+            "    while (t--)",
+            "        solve();",
+            "    return 0;",
+            "}"
+        ]
+    },
+    "Fast IO": {
+        "scope": "cpp",
+        "prefix": "fast",
+        "body": [
+            "ios::sync_with_stdio(false);",
+            "cin.tie(NULL);"
+        ]
+    },
+    "Long Long": {
+        "scope": "cpp",
+        "prefix": "ll",
+        "body": [
+            "using ll = long long;"
+        ]
+    },
+    "For Loop n": {
+        "scope": "cpp",
+        "prefix": "forn",
+        "body": [
+            "for (int i = 0; i < n; i++)",
+            "{",
+            "    $0",
+            "}"
+        ]
+    },
+    "For Loop 1 to n": {
+        "scope": "cpp",
+        "prefix": "fori",
+        "body": [
+            "for (int i = 1; i <= n; i++)",
+            "{",
+            "    $0",
+            "}"
+        ]
+    },
+    "YES Output": {
+        "scope": "cpp",
+        "prefix": "yesno",
+        "body": [
+            "cout << \"YES\\n\";"
+        ]
+    },
+    "NO Output": {
+        "scope": "cpp",
+        "prefix": "nono",
+        "body": [
+            "cout << \"NO\\n\";"
+        ]
+    },
+    "Two Pointers": {
+        "scope": "cpp",
+        "prefix": "tp",
+        "body": [
+            "int l = 0;",
+            "for (int r = 0; r < n; r++)",
+            "{",
+            "    while (l <= r && /* condition */)",
+            "    {",
+            "        l++;",
+            "    }",
+            "}"
+        ]
+    },
+    "Binary Search on Answer": {
+        "scope": "cpp",
+        "prefix": "bs",
+        "body": [
+            "ll l = 0, r = 1e18;",
+            "while (l < r)",
+            "{",
+            "    ll mid = l + (r - l) / 2;",
+            "    if (check(mid))",
+            "        r = mid;",
+            "    else",
+            "        l = mid + 1;",
+            "}"
+        ]
+    },
+    "Lower Bound": {
+        "scope": "cpp",
+        "prefix": "lb",
+        "body": [
+            "int idx = lower_bound(all(a), x) - a.begin();"
+        ]
+    },
+    "Upper Bound": {
+        "scope": "cpp",
+        "prefix": "ub",
+        "body": [
+            "int idx = upper_bound(all(a), x) - a.begin();"
+        ]
+    },
+    "Prefix Sum": {
+        "scope": "cpp",
+        "prefix": "pref",
+        "body": [
+            "pref[0] = 0;",
+            "for (int i = 0; i < n; i++)",
+            "{",
+            "    pref[i + 1] = pref[i] + a[i];",
+            "}"
+        ]
+    },
+    "Frequency Map": {
+        "scope": "cpp",
+        "prefix": "freq",
+        "body": [
+            "map<int, int> mp;",
+            "for (auto x : a)",
+            "    mp[x]++;"
+        ]
+    },
+    "DFS": {
+        "scope": "cpp",
+        "prefix": "dfs",
+        "body": [
+            "void dfs(int u)",
+            "{",
+            "    vis[u] = 1;",
+            "    for (auto v : adj[u])",
+            "    {",
+            "        if (!vis[v])",
+            "            dfs(v);",
+            "    }",
+            "}"
+        ]
+    },
+    "BFS": {
+        "scope": "cpp",
+        "prefix": "bfs",
+        "body": [
+            "queue<int> q;",
+            "q.push(src);",
+            "vis[src] = 1;",
+            "while (!q.empty())",
+            "{",
+            "    int u = q.front();",
+            "    q.pop();",
+            "    for (auto v : adj[u])",
+            "    {",
+            "        if (!vis[v])",
+            "        {",
+            "            vis[v] = 1;",
+            "            q.push(v);",
+            "        }",
+            "    }",
+            "}"
+        ]
+    },
+    "Grid Directions 4": {
+        "scope": "cpp",
+        "prefix": "grid4",
+        "body": [
+            "int dx[4] = {1, -1, 0, 0};",
+            "int dy[4] = {0, 0, 1, -1};"
+        ]
+    },
+    "Priority Queue Max": {
+        "scope": "cpp",
+        "prefix": "pqmax",
+        "body": [
+            "priority_queue<int> pq;"
+        ]
+    },
+    "Priority Queue Min": {
+        "scope": "cpp",
+        "prefix": "pqmin",
+        "body": [
+            "priority_queue<int, vector<int>, greater<int>> pq;"
+        ]
+    },
+    "Set": {
+        "scope": "cpp",
+        "prefix": "set",
+        "body": [
+            "set<int> st;"
+        ]
+    },
+    "Multiset": {
+        "scope": "cpp",
+        "prefix": "multiset",
+        "body": [
+            "multiset<int> ms;"
+        ]
+    },
+    "GCD": {
+        "scope": "cpp",
+        "prefix": "gcd",
+        "body": [
+            "__gcd(a, b)"
+        ]
+    },
+    "LCM": {
+        "scope": "cpp",
+        "prefix": "lcm",
+        "body": [
+            "a / __gcd(a, b) * b"
+        ]
+    },
+    "Popcount": {
+        "scope": "cpp",
+        "prefix": "popc",
+        "body": [
+            "__builtin_popcountll(x)"
+        ]
+    },
+    "Bit Check": {
+        "scope": "cpp",
+        "prefix": "bit",
+        "body": [
+            "(x >> i) & 1"
+        ]
+    },
+    "Debug Macro": {
+        "scope": "cpp",
+        "prefix": "dbg",
+        "body": [
+            "#ifndef ONLINE_JUDGE",
+            "#define debug(x) cerr << #x << \" = \" << x << endl;",
+            "#else",
+            "#define debug(x)",
+            "#endif"
+        ]
+    },
+    "Assert": {
+        "scope": "cpp",
+        "prefix": "assert",
+        "body": [
+            "assert($0);"
+        ]
+    },
+    "Random Generator": {
+        "scope": "cpp",
+        "prefix": "rng",
+        "body": [
+            "mt19937 rng(chrono::steady_clock::now().time_since_epoch().count());"
+        ]
+    },
+    "Shuffle Array": {
+        "scope": "cpp",
+        "prefix": "shuffle",
+        "body": [
+            "shuffle(all(a), rng);"
+        ]
+    }
+}
