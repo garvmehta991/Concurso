@@ -4,7 +4,7 @@
     "java": "cd $dir && javac $fileName && java $fileNameWithoutExt",
     "c": "cd $dir && gcc $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
     "zig": "zig run",
-    "cpp": "cd $dir && g++ -std=gnu++17 -O2 -Wall $fileName -o $fileNameWithoutExt && ./$fileNameWithoutExt",
+    "cpp": "cd $dir && g++ -std=gnu++17 -O2 -Wall $fileName -o E:\\Nous\\.vscode\\cph\\$fileNameWithoutExt.exe && E:\\Nous\\.vscode\\cph\\$fileNameWithoutExt.exe",
     "objective-c": "cd $dir && gcc -framework Cocoa $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
     "php": "php",
     "python": "python -u",
@@ -71,5 +71,24 @@
     "strings": false
   },
   "files.autoSave": "afterDelay",
-  "terminal.integrated.fontSize": 14
+  "terminal.integrated.fontSize": 14,
+  "cph.general.saveLocation": "E:\\Nous\\.vscode\\cph",
+  "cph.general.defaultLanguage": "cpp",
+  "cph.language.cpp.Command": "g++",
+  "cph.language.cpp.Args": "-std=gnu++17 -O2 -Wall",
+  "cph.general.autoShowJudge": true,
+  "cph.general.hideStderrorWhenCompiledOK": true,
+  "cph.general.firstTime": false,
+  "files.exclude": {
+    ".vscode/cph": true,
+    "**/*.prob": true,
+    "**/*.bin": true,
+    "**/*.exe": true
+  },
+  "search.exclude": {
+    ".vscode/cph": true,
+    "**/*.prob": true,
+    "**/*.bin": true,
+    "**/*.exe": true
+  }
 }

@@ -1,7 +1,8 @@
 desktop.ini
 **.exe
+**.bin
 **.mp4
-Random/
 Arena/
+.vscode/cph/
 package-lock.json
 **.png
