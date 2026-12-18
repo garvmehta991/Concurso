@@ -90,5 +90,8 @@
     "**/*.prob": true,
     "**/*.bin": true,
     "**/*.exe": true
+  },
+  "material-icon-theme.folders.associations": {
+    "Arena": "Simulations"
   }
 }
